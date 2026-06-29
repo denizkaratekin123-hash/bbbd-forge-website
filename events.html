@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Events — BBBD × The Forge</title>
+  <meta name="description" content="Live events that put you in the room. In person and virtual. Every event ends with you sitting next to people doing the work and refusing to do it alone." />
+  <meta name="theme-color" content="#241712" />
+
+  <meta property="og:title" content="Events — BBBD × The Forge" />
+  <meta property="og:description" content="Live events that put you in the room. In person and virtual." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/both.png" />
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preload" href="assets/fonts/zodiak-900.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/switzer-500.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/main.css" />
+</head>
+<body>
+
+  <!-- ============ AMBIENT LAYERS ============ -->
+  <div class="scroll-rail" aria-hidden="true"><span class="scroll-rail__fill" data-rail-fill></span></div>
+  <div class="ember-field" aria-hidden="true" data-ember-field></div>
+  <div class="cursor" aria-hidden="true" data-cursor></div>
+  <div class="cursor__ring" aria-hidden="true" data-cursor-ring></div>
+
+  <!-- ============ NAVIGATION ============ -->
+  <header class="nav is-tinted" data-nav>
+    <div class="nav__inner shell">
+      <a class="nav__brand" href="index.html" aria-label="BBBD × The Forge home">
+        <img src="assets/img/bbbd_forge_logo.png" alt="BBBD × The Forge" data-nav-mark />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="events.html" aria-current="page">Events</a>
+        <a href="unbreakable-84.html">Unbreakable 84</a>
+        <a href="https://breakingbarriersbuildingdreams.io/brotherhood">Brotherhood</a>
+      </nav>
+      <a class="btn btn--ember nav__cta magnetic" href="https://breakingbarriersbuildingdreams.io/brotherhood" data-magnetic>Join Brotherhood</a>
+      <button class="nav__burger" data-nav-burger aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile tray -->
+  <div class="nav-tray" data-nav-tray aria-hidden="true">
+    <nav class="nav-tray__links" aria-label="Mobile">
+      <a href="events.html" data-tray-link>Events</a>
+      <a href="unbreakable-84.html" data-tray-link>Unbreakable 84</a>
+      <a href="https://breakingbarriersbuildingdreams.io/brotherhood" data-tray-link>Brotherhood</a>
+      <a href="index.html#founders" data-tray-link>Founders</a>
+      <a class="btn btn--ember" href="https://breakingbarriersbuildingdreams.io/brotherhood">Join Brotherhood</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ PAGE HERO ============ -->
+    <section class="pagehero">
+      <img class="pagehero__bg" src="assets/img/community.png" alt="" aria-hidden="true" />
+      <div class="pagehero__veil" aria-hidden="true"></div>
+      <div class="shell pagehero__inner">
+        <a class="pagehero__back" href="index.html"><span class="arrow">&larr;</span> Back to home</a>
+        <span class="eyebrow eyebrow--plain">In person &amp; virtual</span>
+        <h1 class="pagehero__title display" data-split>The Events.</h1>
+        <p class="pagehero__sub lead">Get in the room. In person and virtual. Every event ends in the same place &mdash; you sitting next to people who are doing the work and refusing to do it alone.</p>
+      </div>
+    </section>
+
+    <!-- ============ EVENTS ============ -->
+    <section class="section" style="padding-top: clamp(2rem, 4vw, 3rem)">
+
+      <!-- Perks banner -->
+      <div class="shell">
+        <div class="perks" data-reveal data-perks>
+          <div class="perks__glow" aria-hidden="true"></div>
+          <div class="perks__text">
+            <p class="perks__lead">Brotherhood members attend every virtual event free.</p>
+            <p class="perks__sub">$50 off every in-person ticket. Plus the full chapter recordings library.</p>
+          </div>
+          <div class="perks__action">
+            <a class="btn btn--ember magnetic" href="https://breakingbarriersbuildingdreams.io/brotherhood" data-magnetic>Join The Brotherhood</a>
+            <span class="perks__micro">$44/month. Founding member rate. Locked in forever.</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- UPCOMING -->
+      <div class="shell events__group">
+        <h4 class="events__grouphead"><span>Upcoming</span></h4>
+        <div class="events__grid">
+
+          <article class="ev" data-reveal data-event-type="virtual">
+            <div class="ev__media">
+              <span class="ph ph--ev" data-monogram="DH" data-label="David Henning"></span>
+              <span class="ev__type">Virtual</span>
+              <span class="ev__status">Upcoming</span>
+              <div class="ev__price">
+                <span class="ev__price-pub"><b>Free</b><i>Limited seats</i></span>
+                <span class="ev__price-bro"><b>Free</b><i>Members · replay forever</i></span>
+              </div>
+            </div>
+            <div class="ev__body">
+              <span class="ev__date">Jan 9, 2026 · 7 PM CT</span>
+              <h5 class="ev__title">Building Wealth That Lasts</h5>
+              <span class="ev__speaker">David Henning · Co-Founder, Vantage Financial Alliance</span>
+              <p class="ev__desc">90 minutes on creating financial freedom that survives generations. Live Q&amp;A at the end.</p>
+              <button class="btn btn--ghost btn--block ev__cta" data-event-cta data-event-mode="virtual">Save My Spot</button>
+            </div>
+          </article>
+
+          <article class="ev" data-reveal data-event-type="virtual">
+            <div class="ev__media">
+              <span class="ph ph--ev" data-monogram="BL" data-label="Britt Lefkoe"></span>
+              <span class="ev__type">Virtual</span>
+              <span class="ev__status">Upcoming</span>
+              <div class="ev__price">
+                <span class="ev__price-pub"><b>Free</b><i>Limited seats</i></span>
+                <span class="ev__price-bro"><b>Free</b><i>Members · replay forever</i></span>
+              </div>
+            </div>
+            <div class="ev__body">
+              <span class="ev__date">Jan 23, 2026 · 7 PM CT</span>
+              <h5 class="ev__title">Belief Transformation: Rewiring The Patterns</h5>
+              <span class="ev__speaker">Britt Lefkoe</span>
+              <p class="ev__desc">90 minutes on the hidden beliefs running your life from underneath. Neuroscience-backed work to clear them.</p>
+              <button class="btn btn--ghost btn--block ev__cta" data-event-cta data-event-mode="virtual">Save My Spot</button>
+            </div>
+          </article>
+
+          <article class="ev" data-reveal data-event-type="virtual">
+            <div class="ev__media">
+              <span class="ph ph--ev" data-monogram="MJ" data-label="Montell &amp; Kristin Jordan"></span>
+              <span class="ev__type">Virtual</span>
+              <span class="ev__status">Upcoming</span>
+              <div class="ev__price">
+                <span class="ev__price-pub"><b>Free</b><i>Limited seats</i></span>
+                <span class="ev__price-bro"><b>Free</b><i>Members · replay forever</i></span>
+              </div>
+            </div>
+            <div class="ev__body">
+              <span class="ev__date">Feb 6, 2026 · 7 PM CT</span>
+              <h5 class="ev__title">Marriage Through Fire</h5>
+              <span class="ev__speaker">Montell and Kristin Jordan</span>
+              <p class="ev__desc">A real conversation on rebuilding trust, surviving the worst chapter of a marriage, and creating a partnership built to last.</p>
+              <button class="btn btn--ghost btn--block ev__cta" data-event-cta data-event-mode="virtual">Save My Spot</button>
+            </div>
+          </article>
+
+          <article class="ev" data-reveal data-event-type="virtual">
+            <div class="ev__media">
+              <span class="ph ph--ev" data-monogram="OM" data-label="Ovie Mughelli"></span>
+              <span class="ev__type">Virtual</span>
+              <span class="ev__status">Upcoming</span>
+              <div class="ev__price">
+                <span class="ev__price-pub"><b>Free</b><i>Limited seats</i></span>
+                <span class="ev__price-bro"><b>Free</b><i>Members · replay forever</i></span>
+              </div>
+            </div>
+            <div class="ev__body">
+              <span class="ev__date">Feb 20, 2026 · 7 PM CT</span>
+              <h5 class="ev__title">Beyond The Game: Identity After The Win</h5>
+              <span class="ev__speaker">Ovie Mughelli · Former NFL standout</span>
+              <p class="ev__desc">90 minutes on rebuilding identity when the thing you were known for ends.</p>
+              <button class="btn btn--ghost btn--block ev__cta" data-event-cta data-event-mode="virtual">Save My Spot</button>
+            </div>
+          </article>
+
+          <article class="ev ev--feature" data-reveal data-event-type="inperson">
+            <div class="ev__media">
+              <span class="ph ph--ev ph--wide" data-monogram="F4" data-label="The Forge Chapter 4"></span>
+              <span class="ev__type ev__type--ember">In Person</span>
+              <span class="ev__status">Upcoming</span>
+              <div class="ev__price">
+                <span class="ev__price-pub"><b>$122</b><i>Public</i></span>
+                <span class="ev__price-bro"><b>$72</b><i>Brotherhood</i></span>
+              </div>
+            </div>
+            <div class="ev__body">
+              <span class="ev__date">Spring 2026 · TBA</span>
+              <h5 class="ev__title">The Forge Chapter 4</h5>
+              <span class="ev__speaker">Location TBA</span>
+              <p class="ev__desc">Next chapter of the live event series. Five pillars. Twelve speakers. Two days. Details dropping soon.</p>
+              <button class="btn btn--ember btn--block ev__cta" data-event-cta data-event-mode="inperson">Join Waitlist</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- PAST -->
+      <div class="shell events__group">
+        <h4 class="events__grouphead"><span>Past</span><small>Social proof. This is what the room looks like.</small></h4>
+        <div class="events__grid">
+          <article class="ev ev--past" data-reveal data-event-type="inperson">
+            <div class="ev__media">
+              <img class="ev__img" src="assets/img/phoenix.png" alt="The Forge Chapter 3, Phoenix" />
+              <span class="ev__type ev__type--ember">In Person</span>
+              <span class="ev__status ev__status--soldout">Sold Out</span>
+              <div class="ev__price">
+                <span class="ev__price-pub ev__price-pub--strike"><b>$120</b><i>Original</i></span>
+                <span class="ev__price-bro"><b>$99</b><i>Sale price</i></span>
+              </div>
+            </div>
+            <div class="ev__body">
+              <span class="ev__date">May 6, 2025 · Phoenix, AZ</span>
+              <h5 class="ev__title">The Forge Chapter 3 — Phoenix</h5>
+              <span class="ev__speaker">Past event</span>
+              <p class="ev__desc">Chapter 3 went deeper than Chapter 1 or 2. A gathering of men who refused to stay comfortable, passive, or average. Five pillars. Lunch included. 50% off for military, police, and first responders.</p>
+              <button class="btn btn--ghost btn--block ev__cta" data-event-cta data-event-mode="recap">Watch The Recap</button>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- End-of-page push -->
+      <div class="shell">
+        <div class="evpush" data-reveal>
+          <img class="evpush__bg" src="assets/img/community.png" alt="" aria-hidden="true" />
+          <span class="evpush__tag">The Brotherhood</span>
+          <blockquote class="evpush__quote">You can buy every ticket separately. Or you can become a Brotherhood member and stop counting.</blockquote>
+          <a class="btn btn--ember btn--lg magnetic" href="https://breakingbarriersbuildingdreams.io/brotherhood" data-magnetic>See Membership Details</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="shell">
+      <img class="footer__lockup" src="assets/img/bbbd_forge_logo.png" alt="BBBD × The Forge" />
+      <div class="footer__cols">
+        <div class="footer__col footer__brand">
+          <p class="footer__tagline">Change culture. One person at a time.</p>
+          <div class="footer__social">
+            <a href="https://instagram.com" aria-label="Instagram">Instagram</a>
+            <a href="https://youtube.com" aria-label="YouTube">YouTube</a>
+            <a href="https://tiktok.com" aria-label="TikTok">TikTok</a>
+            <a href="https://x.com" aria-label="X">X</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <span class="footer__coltitle">Site</span>
+          <a href="events.html">Events</a>
+          <a href="unbreakable-84.html">Unbreakable 84</a>
+          <a href="https://breakingbarriersbuildingdreams.io/brotherhood">Brotherhood</a>
+          <a href="index.html#founders">Founders</a>
+          <a href="mailto:hello@breakingbarriersbuildingdreams.io">Contact</a>
+        </div>
+        <div class="footer__col">
+          <span class="footer__coltitle">Programs</span>
+          <a href="unbreakable-84.html">Unbreakable 84</a>
+          <a href="https://breakingbarriersbuildingdreams.io/brotherhood">Brotherhood Community</a>
+          <a href="events.html">Live Events</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Breaking Barriers Building Dreams × The Forge</span>
+        <span class="footer__legal">
+          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Refund Policy</a>
+        </span>
+        <span>Built in partnership. Built for the long road.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ MEMBERSHIP MODAL ============ -->
+  <dialog class="modal" data-modal aria-labelledby="modal-title">
+    <div class="modal__card">
+      <button class="modal__close" data-modal-close aria-label="Close">✕</button>
+      <span class="eyebrow eyebrow--plain">Before you go</span>
+      <h3 id="modal-title" class="modal__title">Wait. You can attend this for free.</h3>
+      <p class="modal__body">Brotherhood members attend every virtual event at no cost. Members save $50 on this in-person event. Plus access to the full library of past chapter recordings worth $450 alone.</p>
+      <p class="modal__body"><strong>$44 a month. Founding rate locks in forever. The rate you join at is the rate you keep.</strong></p>
+      <div class="modal__actions">
+        <a class="btn btn--ember btn--block" href="https://breakingbarriersbuildingdreams.io/brotherhood">Join Brotherhood and Save</a>
+        <button class="btn btn--ghost btn--block" data-modal-continue>No thanks, continue as guest</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/SplitText.min.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BBBD × The Forge — Two forges. One fire.</title>
+  <meta name="description" content="Live events that put you in the room. A community that keeps you there every day after. Built for the man or woman who is done going through the motions." />
+  <meta name="theme-color" content="#241712" />
+
+  <meta property="og:title" content="BBBD × The Forge — Two forges. One fire." />
+  <meta property="og:description" content="Live events that put you in the room. A community that keeps you there every day after." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/img/both.png" />
+
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="preload" href="assets/fonts/zodiak-900.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="assets/fonts/switzer-500.woff2" as="font" type="font/woff2" crossorigin />
+
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/tokens.css" />
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/main.css" />
+
+  <!-- No-JS: never trap content behind the loader / motion start states -->
+  <noscript><style>
+    .loader, .ember-field, .cursor, .cursor__ring, .hero__fade { display: none !important; }
+    .hero__video { opacity: 1 !important; }
+  </style></noscript>
+</head>
+<body>
+
+  <!-- ============ AMBIENT LAYERS ============ -->
+  <div class="scroll-rail" aria-hidden="true"><span class="scroll-rail__fill" data-rail-fill></span></div>
+  <div class="ember-field" aria-hidden="true" data-ember-field></div>
+  <div class="cursor" aria-hidden="true" data-cursor></div>
+  <div class="cursor__ring" aria-hidden="true" data-cursor-ring></div>
+
+  <!-- ============ 0. LOADER ============ -->
+  <div class="loader" data-loader role="status" aria-label="Loading">
+    <button class="loader__skip" data-loader-skip type="button">Skip</button>
+    <div class="loader__stage">
+      <img class="loader__mark loader__mark--bbbd" src="assets/img/bbbd_logo.png" alt="" data-loader-bbbd />
+      <img class="loader__mark loader__mark--forge" src="assets/img/theforgelogo.png" alt="" data-loader-forge />
+      <div class="loader__merged" data-loader-merged>
+        <img src="assets/img/bbbd_forge_logo.png" alt="BBBD and The Forge" />
+        <span class="loader__tag">FORGED IN PARTNERSHIP</span>
+      </div>
+      <span class="loader__flash" data-loader-flash aria-hidden="true"></span>
+    </div>
+  </div>
+
+  <!-- ============ 1. NAVIGATION ============ -->
+  <header class="nav" data-nav>
+    <div class="nav__inner shell">
+      <a class="nav__brand" href="#top" aria-label="BBBD × The Forge home">
+        <img src="assets/img/bbbd_forge_logo.png" alt="BBBD × The Forge" data-nav-mark />
+      </a>
+      <nav class="nav__links" aria-label="Primary">
+        <a href="events.html" data-nav-link>Events</a>
+        <a href="unbreakable-84.html" data-nav-link>Unbreakable 84</a>
+        <a href="https://breakingbarriersbuildingdreams.io/brotherhood">Brotherhood</a>
+      </nav>
+      <a class="btn btn--ember nav__cta magnetic" href="https://breakingbarriersbuildingdreams.io/brotherhood" data-magnetic>Join Brotherhood</a>
+      <button class="nav__burger" data-nav-burger aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile tray -->
+  <div class="nav-tray" data-nav-tray aria-hidden="true">
+    <nav class="nav-tray__links" aria-label="Mobile">
+      <a href="events.html" data-tray-link>Events</a>
+      <a href="unbreakable-84.html" data-tray-link>Unbreakable 84</a>
+      <a href="https://breakingbarriersbuildingdreams.io/brotherhood" data-tray-link>Brotherhood</a>
+      <a href="#founders" data-tray-link>Founders</a>
+      <a class="btn btn--ember" href="https://breakingbarriersbuildingdreams.io/brotherhood">Join Brotherhood</a>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ 2. HERO ============ -->
+    <section class="hero" data-hero>
+      <div class="hero__media" data-hero-media>
+        <video class="hero__video" data-hero-video muted loop playsinline autoplay preload="auto"
+               poster="assets/img/phoenix.png">
+          <source src="https://assets.cdn.filesafe.space/VnO4pH2h7Qo5vIcVoGI6/media/69f8f80c8416833e7deb6e12.mp4" type="video/mp4" />
+        </video>
+        <div class="hero__base-overlay"></div>
+        <div class="hero__fade" data-hero-fade></div>
+      </div>
+
+      <div class="hero__content shell" data-hero-content>
+        <span class="eyebrow eyebrow--plain hero__eyebrow">BBBD × The Forge</span>
+        <h1 class="hero__title display" data-split>Two forges.<br />One fire.</h1>
+        <p class="hero__sub lead" data-hero-fadeup>
+          Live events that put you in the room. A community that keeps you there every single day after.
+          Built for the man or woman who is done going through the motions.
+        </p>
+        <div class="hero__cta" data-hero-fadeup>
+          <a class="btn btn--ember btn--lg magnetic" href="events.html" data-magnetic>Explore Events</a>
+          <a class="btn btn--ghost btn--lg magnetic" href="unbreakable-84.html" data-magnetic>Unbreakable 84</a>
+        </div>
+        <p class="hero__micro" data-hero-fadeup>1,000,000 lives. One decision at a time.</p>
+      </div>
+
+      <a class="hero__scrollcue" href="#mission" aria-label="Scroll to mission" data-scrollcue>
+        <span class="hero__scrollcue-line"></span>
+        <span class="hero__scrollcue-label">Scroll</span>
+      </a>
+    </section>
+
+    <!-- ============ 3. THE MISSION ============ -->
+    <section class="mission section" id="mission">
+      <div class="shell mission__grid">
+        <figure class="mission__figure" data-reveal>
+          <div class="mission__figframe" data-parallax-frame>
+            <img src="assets/img/mission.webp" alt="The BBBD × Forge community gathered in the room together" data-parallax-img />
+          </div>
+          <figcaption class="mission__figcap">
+            <span class="mission__pull-mark" aria-hidden="true">“</span>
+            People need an environment that demands more from them than the world does.
+          </figcaption>
+        </figure>
+
+        <div class="mission__statement">
+          <span class="eyebrow" data-reveal>The Mission</span>
+          <h2 class="mission__title" data-split>Change culture. <br class="br-opt" />One person at a time.</h2>
+          <div class="mission__body prose" data-reveal>
+            <p>We are not a course. We are not content. We are the standard you raise your life to. Two organizations built on the same belief. People need structure. People need community. People need an environment that demands more from them than the world around them does.</p>
+            <p>When a person finally gets that environment they do not just change their own life. They change the life of everyone around them.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- ===== Five Pillars — compact single row ===== -->
+      <div class="shell pillars" data-pillars>
+        <ol class="pillars__list">
+          <li class="pillar" data-pillar>
+            <span class="pillar__thumb"><img src="assets/img/pillar-faith.webp" alt="" loading="lazy" /><b class="pillar__num">01</b></span>
+            <h3 class="pillar__name">Faith</h3>
+            <p>Conviction, not convenience.</p>
+          </li>
+          <li class="pillar" data-pillar>
+            <span class="pillar__thumb"><img src="assets/img/pillar-family.webp" alt="" loading="lazy" /><b class="pillar__num">02</b></span>
+            <h3 class="pillar__name">Family</h3>
+            <p>The first proving ground.</p>
+          </li>
+          <li class="pillar" data-pillar>
+            <span class="pillar__thumb"><img src="assets/img/pillar-family.webp" alt="" loading="lazy" /><b class="pillar__num">03</b></span>
+            <h3 class="pillar__name">Fatherhood</h3>
+            <p>Legacy through example.</p>
+          </li>
+          <li class="pillar" data-pillar>
+            <span class="pillar__thumb"><img src="assets/img/pillar-family.webp" alt="" loading="lazy" /><b class="pillar__num">04</b></span>
+            <h3 class="pillar__name">Finance</h3>
+            <p>Stewardship, not status.</p>
+          </li>
+          <li class="pillar" data-pillar>
+            <span class="pillar__thumb"><img src="assets/img/pillar-family.webp" alt="" loading="lazy" /><b class="pillar__num">05</b></span>
+            <h3 class="pillar__name">Fitness</h3>
+            <p>Discipline is non-negotiable.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ 5. THE FOUNDERS ============ -->
+    <section class="founders section" id="founders">
+      <div class="shell founders__head">
+        <span class="eyebrow" data-reveal>The Founders</span>
+        <h2 data-split>Two people. One mission.</h2>
+      </div>
+
+      <!-- Card 1 — Kyle Zellweger -->
+      <article class="founder shell" data-founder data-founder-dir="left">
+        <div class="founder__stack">
+          <div class="founder__primary" data-parallax-frame>
+            <img src="assets/img/1.png" alt="Kyle Zellweger, founder of Breaking Barriers Building Dreams" data-parallax-img />
+          </div>
+          <div class="founder__secondary" data-parallax="1.1">
+            <img src="assets/img/2.png" alt="Kyle Zellweger in training" />
+          </div>
+          <div class="founder__nametag">
+            <strong>Kyle Zellweger</strong>
+            <span>Founder, BBBD</span>
+          </div>
+          <span class="founder__bar" aria-hidden="true"></span>
+          <blockquote class="founder__pull">“I did not find a program that changed my life. I built one.”</blockquote>
+        </div>
+        <div class="founder__copy prose" data-reveal>
+          <p>Former junior hockey prospect. Career ended by a car accident. 45 days in jail. Walked out sober and thought I had done the work. I had not. Replaced alcohol with drugs. Years in the oilfield. 12 hour days. Three quarters of the year away from family. Living in an environment that broke me from the inside out.</p>
+          <p>I hit a second rock bottom. Quiet. Not dramatic. Looked at my life and could not ignore the cost anymore.</p>
+          <p>Found 75 Hard. Completed it five times. Built my life from scratch with discipline as the only tool I had. Then my daughter was on the way. She did not get a vote on who her father was going to be.</p>
+          <p>Everything I have built since has been built for her. And for every person who needed a room like this and could not find one. So I built it.</p>
+        </div>
+      </article>
+
+      <!-- Card 2 — Kyle Auffray (mirrored) -->
+      <article class="founder founder--mirror shell" data-founder data-founder-dir="right">
+        <div class="founder__stack">
+          <div class="founder__primary" data-parallax-frame>
+            <img src="assets/img/3.png" alt="Kyle Auffray, founder of The Forge" data-parallax-img />
+          </div>
+          <div class="founder__secondary" data-parallax="1.1">
+            <img src="assets/img/4.png" alt="Kyle Auffray speaking at a Forge event" />
+          </div>
+          <div class="founder__nametag">
+            <strong>Kyle Auffray</strong>
+            <span>Founder, The Forge</span>
+          </div>
+          <span class="founder__bar" aria-hidden="true"></span>
+          <blockquote class="founder__pull">“Real transformation does not happen on a screen. It happens in a room.”</blockquote>
+        </div>
+        <div class="founder__copy prose" data-reveal>
+          <p>Real transformation does not happen on a screen. It happens in a room. With real pressure. When you sit next to someone who is going through exactly what you are going through and you both decide that today is the day things change.</p>
+          <p>The Forge was built around five pillars that actually matter. Faith. Family. Finance. Fitness. Fatherhood. Six months. Events across the country. 20 speakers who flew in from all over the United States to pour into the men and women in those rooms. Over 44,000 followers. Over 10 million views.</p>
+          <p>But the number that matters is the one we cannot count. Lives changed in a way statistics will never capture.</p>
+          <p>The Forge is not built by one person. It is built by people willing to sharpen one another. Iron sharpens iron.</p>
+        </div>
+      </article>
+
+      <!-- Joined forces -->
+      <div class="joined shell" data-reveal>
+        <div class="joined__media">
+          <div class="joined__frame" data-parallax-frame>
+            <img src="assets/img/both.png" alt="Both founders together" data-parallax-img />
+          </div>
+          <span class="joined__tag">Two forges. One fire.</span>
+          <blockquote class="joined__quote">“This is not a business partnership. This is mission alignment.”</blockquote>
+        </div>
+        <div class="joined__copy">
+          <h3 data-reveal>Two organizations. One person we both serve.</h3>
+          <div class="prose" data-reveal>
+            <p>Separately we were serving the same person. The man or woman who is done going through the motions. Who knows there is more in them than they have been showing. Who has tried to change before and found that willpower and information alone are not enough.</p>
+            <p>Together we are giving that person everything they need. The Forge puts you in the room. Breaking Barriers Building Dreams keeps you there every single day after. The live events feed the community. The community feeds the live events. You never have to do this alone again.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 6. CHOOSE YOUR PATH ============ -->
+    <section class="paths section" id="paths" data-paths>
+      <div class="shell paths__head">
+        <span class="eyebrow" data-reveal>Where you go next</span>
+        <h2 data-split>Choose your path.</h2>
+        <p class="lead" data-reveal>Both lead to the same place. The version of you that does not flinch.</p>
+      </div>
+
+      <div class="shell">
+        <div class="pathcards">
+          <a class="pathcard" href="events.html" data-reveal>
+            <div class="pathcard__media">
+              <img src="assets/img/phoenix.png" alt="" loading="lazy" />
+            </div>
+            <div class="pathcard__body">
+              <span class="pathcard__kicker">In person &amp; virtual</span>
+              <h3>The Events</h3>
+              <p>Get in the room. Live events that put you shoulder to shoulder with people doing the work, and refusing to do it alone.</p>
+              <span class="pathcard__go">Explore events <span class="arrow">&rarr;</span></span>
+            </div>
+          </a>
+
+          <a class="pathcard" href="unbreakable-84.html" data-reveal>
+            <div class="pathcard__media">
+              <img src="assets/img/shirt.png" alt="" loading="lazy" />
+            </div>
+            <div class="pathcard__body">
+              <span class="pathcard__kicker">The flagship</span>
+              <h3>Unbreakable 84</h3>
+              <p>84 days. No exceptions. Seven non-negotiables, every single day, until you become the standard everyone around you rises to.</p>
+              <span class="pathcard__go">See the program <span class="arrow">&rarr;</span></span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 8. FINAL MOMENT ============ -->
+    <section class="final section" id="final" data-final>
+      <div class="final__pulse" aria-hidden="true"></div>
+      <div class="shell shell--narrow final__inner">
+        <p class="final__lines">
+          <span data-final-line>One person at a time.</span>
+          <span data-final-line>One decision at a time.</span>
+          <span data-final-line>One million lives.</span>
+        </p>
+        <p class="final__sub" data-final-line>The next decision is yours.</p>
+        <a class="btn btn--ember btn--lg magnetic" href="#paths" data-magnetic>Find Your Path</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ 9. FOOTER ============ -->
+  <footer class="footer">
+    <div class="shell">
+      <img class="footer__lockup" src="assets/img/bbbd_forge_logo.png" alt="BBBD × The Forge" />
+      <div class="footer__cols">
+        <div class="footer__col footer__brand">
+          <p class="footer__tagline">Change culture. One person at a time.</p>
+          <div class="footer__social">
+            <a href="https://instagram.com" aria-label="Instagram">Instagram</a>
+            <a href="https://youtube.com" aria-label="YouTube">YouTube</a>
+            <a href="https://tiktok.com" aria-label="TikTok">TikTok</a>
+            <a href="https://x.com" aria-label="X">X</a>
+          </div>
+        </div>
+        <div class="footer__col">
+          <span class="footer__coltitle">Site</span>
+          <a href="events.html">Events</a>
+          <a href="unbreakable-84.html">Unbreakable 84</a>
+          <a href="https://breakingbarriersbuildingdreams.io/brotherhood">Brotherhood</a>
+          <a href="#founders">Founders</a>
+          <a href="mailto:hello@breakingbarriersbuildingdreams.io">Contact</a>
+        </div>
+        <div class="footer__col">
+          <span class="footer__coltitle">Programs</span>
+          <a href="unbreakable-84.html">Unbreakable 84</a>
+          <a href="https://breakingbarriersbuildingdreams.io/brotherhood">Brotherhood Community</a>
+          <a href="events.html">Live Events</a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 Breaking Barriers Building Dreams × The Forge</span>
+        <span class="footer__legal">
+          <a href="#">Privacy</a><a href="#">Terms</a><a href="#">Refund Policy</a>
+        </span>
+        <span>Built in partnership. Built for the long road.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/vendor/lenis.min.js"></script>
+  <script src="assets/vendor/gsap.min.js"></script>
+  <script src="assets/vendor/ScrollTrigger.min.js"></script>
+  <script src="assets/vendor/SplitText.min.js"></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

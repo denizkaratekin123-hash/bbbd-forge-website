@@ -1,0 +1,263 @@
+/* ============================================================
+   BASE — reset, primitives, buttons, ambient utilities
+   ============================================================ */
+
+*, *::before, *::after { box-sizing: border-box; }
+* { margin: 0; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: auto; /* Lenis owns scrolling */
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  color: var(--ink-soft);
+  background: var(--bg);
+  min-height: 100vh;
+  overflow-x: clip;
+  font-feature-settings: "ss01", "cv01";
+}
+
+/* Lenis */
+html.lenis, html.lenis body { height: auto; }
+.lenis.lenis-smooth { scroll-behavior: auto !important; }
+.lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
+.lenis.lenis-stopped { overflow: clip; }
+
+img, video, svg { display: block; max-width: 100%; height: auto; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { background: none; border: none; cursor: pointer; }
+a { color: inherit; text-decoration: none; }
+ul, ol { list-style: none; padding: 0; }
+
+::selection { background: var(--ember); color: var(--ember-ink); }
+
+:focus-visible {
+  outline: 2px solid var(--ember-bright);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+/* --- Headings --- */
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--ink);
+  line-height: var(--lh-tight);
+  letter-spacing: var(--tracking-display);
+  text-wrap: balance;
+}
+h1 { font-size: var(--fs-h1); }
+h2 { font-size: var(--fs-h2); }
+h3 { font-size: var(--fs-h3); line-height: var(--lh-snug); }
+
+p { text-wrap: pretty; }
+
+strong, b { color: var(--ink); font-weight: 600; }
+
+/* ============================================================
+   LAYOUT PRIMITIVES
+   ============================================================ */
+.shell {
+  width: 100%;
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+.shell--narrow { max-width: var(--maxw-narrow); }
+
+.section { position: relative; padding-block: var(--section-y); }
+
+/* ============================================================
+   TYPE UTILITIES
+   ============================================================ */
+.eyebrow {
+  font-family: var(--font-sans);
+  font-size: var(--fs-eyebrow);
+  font-weight: 600;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--ember);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.7em;
+}
+.eyebrow::before {
+  content: "";
+  width: 1.8em; height: 1px;
+  background: linear-gradient(90deg, var(--ember), transparent);
+}
+.eyebrow--plain::before { display: none; }
+
+.display {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: var(--fs-display);
+  line-height: 0.98;
+  letter-spacing: var(--tracking-display);
+  color: var(--ink);
+  text-wrap: balance;
+}
+
+.lead {
+  font-size: var(--fs-lead);
+  line-height: 1.5;
+  color: var(--ink-soft);
+  max-width: 54ch;
+}
+.prose { max-width: var(--measure); }
+.prose p + p { margin-top: 1.1em; }
+.measure-tight { max-width: 38ch; }
+
+.text-ember { color: var(--ember); }
+.u-vh {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
+
+/* ============================================================
+   BUTTONS
+   ============================================================ */
+.btn {
+  --btn-pad-y: 1.05rem;
+  --btn-pad-x: 1.9rem;
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6em;
+  padding: var(--btn-pad-y) var(--btn-pad-x);
+  font-family: var(--font-sans);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  border-radius: 100px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  transition: background var(--dur-fast) var(--ease-quart),
+              border-color var(--dur-fast) var(--ease-quart),
+              color var(--dur-fast) var(--ease-quart),
+              transform var(--dur-fast) var(--ease-quart);
+  will-change: transform;
+}
+.btn:hover { background: var(--surface-2); border-color: var(--line-strong); }
+.btn:active { transform: scale(0.98); }
+
+.btn--ember {
+  background: var(--ember);
+  color: var(--ember-ink);
+  border-color: transparent;
+  box-shadow: var(--glow-ember);
+}
+.btn--ember:hover {
+  background: var(--ember-bright);
+  color: var(--ember-ink);
+}
+.btn--ghost {
+  background: transparent;
+  border-color: var(--line-strong);
+  color: var(--ink);
+}
+.btn--ghost:hover { background: var(--ink-tint); border-color: var(--ink-mute); }
+
+.btn--lg { --btn-pad-y: 1.2rem; --btn-pad-x: 2.4rem; font-size: 1rem; }
+.btn--block { display: flex; width: 100%; }
+.btn .arrow { transition: transform var(--dur-fast) var(--ease-quart); }
+.btn:hover .arrow { transform: translateX(4px); }
+
+/* Magnetic wrapper holds the actual transform; inner gets press scale */
+.magnetic { display: inline-flex; will-change: transform; }
+
+/* ============================================================
+   AMBIENT: scroll rail, cursor, drift particles
+   ============================================================ */
+.scroll-rail {
+  position: fixed;
+  left: 0; top: 0; bottom: 0;
+  width: 1px;
+  background: var(--line);
+  z-index: var(--z-rail);
+  pointer-events: none;
+}
+.scroll-rail__fill {
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 100%;
+  background: linear-gradient(180deg, var(--ember-bright), var(--ember));
+  transform: scaleY(0);
+  transform-origin: top;
+  box-shadow: 0 0 10px var(--ember);
+}
+
+.cursor {
+  position: fixed;
+  top: 0; left: 0;
+  width: 8px; height: 8px;
+  border-radius: 50%;
+  background: var(--ember-bright);
+  box-shadow: 0 0 12px var(--ember);
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  transform: translate3d(-100px, -100px, 0);
+  mix-blend-mode: screen;
+}
+.cursor__ring {
+  position: fixed;
+  top: 0; left: 0;
+  width: 44px; height: 44px;
+  border: 1px solid oklch(0.732 0.144 61 / 0.6);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: var(--z-cursor);
+  transform: translate3d(-100px, -100px, 0) scale(0.4);
+  opacity: 0;
+  transition: opacity var(--dur-fast) var(--ease-quart),
+              transform var(--dur-fast) var(--ease-quart),
+              border-color var(--dur-fast) var(--ease-quart);
+}
+.cursor__ring.is-active { opacity: 1; transform: translate3d(var(--rx,-100px), var(--ry,-100px), 0) scale(1); }
+body.has-cursor { cursor: none; }
+body.has-cursor a, body.has-cursor button { cursor: none; }
+
+.ember-field {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: var(--z-base);
+  overflow: hidden;
+}
+.ember-particle {
+  position: absolute;
+  bottom: -20px;
+  width: 3px; height: 3px;
+  border-radius: 50%;
+  background: var(--ember-bright);
+  box-shadow: 0 0 8px var(--ember);
+  opacity: 0;
+  will-change: transform, opacity;
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+  .ember-field, .cursor, .cursor__ring { display: none !important; }
+  body.has-cursor, body.has-cursor a, body.has-cursor button { cursor: auto; }
+}
+@media (hover: none), (pointer: coarse) {
+  .cursor, .cursor__ring { display: none !important; }
+  body.has-cursor { cursor: auto; }
+}

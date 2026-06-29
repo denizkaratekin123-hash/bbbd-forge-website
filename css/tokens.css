@@ -1,0 +1,101 @@
+/* ============================================================
+   BBBD × THE FORGE — DESIGN TOKENS
+   Deep warm black. Ember orange (steel just out of the fire).
+   All color in OKLCH. Fluid type + spacing.
+   ============================================================ */
+
+:root {
+  /* --- Surfaces: deep warm black, faintly tinted toward ember hue --- */
+  --bg:          oklch(0.158 0.014 48);   /* page background */
+  --bg-deep:     oklch(0.108 0.012 46);   /* wells, fade-over base, footer */
+  --surface:     oklch(0.205 0.017 48);   /* raised panels, cards */
+  --surface-2:   oklch(0.255 0.019 48);   /* hover / nested raise */
+  --surface-3:   oklch(0.305 0.020 48);
+
+  /* --- Ink: warm off-white ramp (all >= 4.5:1 on --bg for body uses) --- */
+  --ink:         oklch(0.962 0.008 70);   /* primary text */
+  --ink-soft:    oklch(0.820 0.010 64);   /* secondary text / long body */
+  --ink-mute:    oklch(0.680 0.013 58);   /* labels, meta — large/bold only */
+  --ink-faint:   oklch(0.540 0.012 52);   /* hairline captions on light surf */
+
+  /* --- Ember accent (#e8913a — golden amber) --- */
+  --ember:        oklch(0.732 0.144 61);  /* primary accent = #e8913a */
+  --ember-bright: oklch(0.83 0.132 66);   /* highlights, glow core */
+  --ember-deep:   oklch(0.610 0.138 55);  /* pressed, deep accents */
+  --ember-ink:    oklch(0.220 0.052 58);  /* text ON ember fills */
+
+  /* --- Lines & tints --- */
+  --line:        oklch(0.320 0.014 48);   /* hairline borders */
+  --line-strong: oklch(0.420 0.018 48);
+  --ember-tint:  oklch(0.732 0.144 61 / 0.12);
+  --ember-tint-2:oklch(0.732 0.144 61 / 0.22);
+  --ink-tint:    oklch(0.962 0.008 70 / 0.08);
+
+  /* --- Glows --- */
+  --glow-ember:  0 0 60px -10px oklch(0.732 0.144 61 / 0.55);
+  --glow-soft:   0 0 120px -20px oklch(0.732 0.144 61 / 0.35);
+  --shadow-deep: 0 30px 80px -30px oklch(0.05 0 0 / 0.8);
+  --shadow-card: 0 20px 50px -25px oklch(0.04 0 0 / 0.85);
+
+  /* --- Typography --- */
+  --font-display: 'Zodiak', 'Times New Roman', serif;
+  --font-sans:    'Switzer', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Fluid display scale (hero capped ~6rem per craft rules) */
+  --fs-display:  clamp(3rem, 1.6rem + 6.6vw, 6rem);
+  --fs-h1:       clamp(2.4rem, 1.5rem + 3.9vw, 4.1rem);
+  --fs-h2:       clamp(1.9rem, 1.35rem + 2.4vw, 3rem);
+  --fs-h3:       clamp(1.4rem, 1.1rem + 1.3vw, 2rem);
+  --fs-lead:     clamp(1.125rem, 1.02rem + 0.5vw, 1.375rem);
+  --fs-body:     clamp(1rem, 0.97rem + 0.16vw, 1.0625rem);
+  --fs-sm:       0.9375rem;
+  --fs-xs:       0.8125rem;
+  --fs-eyebrow:  clamp(0.72rem, 0.69rem + 0.13vw, 0.8125rem);
+
+  --lh-tight:    1.04;
+  --lh-snug:     1.16;
+  --lh-body:     1.62;   /* light-on-dark: extra air */
+  --tracking-display: -0.022em;
+  --tracking-eyebrow: 0.28em;
+
+  /* --- Spacing (fluid section rhythm) --- */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs:  0.75rem;
+  --space-sm:  1rem;
+  --space-md:  1.5rem;
+  --space-lg:  2.5rem;
+  --space-xl:  4rem;
+  --space-2xl: 6rem;
+  --section-y: clamp(5rem, 3rem + 9vw, 11rem);
+  --gutter:    clamp(1.25rem, 0.6rem + 3vw, 3.5rem);
+  --measure:   68ch;
+
+  /* --- Layout --- */
+  --maxw:        78rem;
+  --maxw-narrow: 46rem;
+  --radius-sm: 6px;
+  --radius:    12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+
+  /* --- Semantic z-index scale --- */
+  --z-base:        1;
+  --z-raised:      10;
+  --z-rail:        20;
+  --z-scrollcue:   30;
+  --z-nav:         100;
+  --z-dropdown:    200;
+  --z-modal-back:  800;
+  --z-modal:       900;
+  --z-toast:       1000;
+  --z-cursor:      10000;
+
+  /* --- Motion --- */
+  --ease-quart: cubic-bezier(0.25, 1, 0.5, 1);
+  --ease-expo:  cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast:   0.22s;
+  --dur:        0.42s;
+  --dur-slow:   0.7s;
+}
